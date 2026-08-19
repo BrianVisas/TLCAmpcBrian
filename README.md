@@ -8,7 +8,11 @@
 
 This extension connects the TLCAmpc multi-drone simulator to an external Bag-of-Functions trajectory-prediction service and makes Trajectory Prediction Tubes (TPTs) available for evaluation, logging, and video visualization.
 
-Compared with this fork's `main` baseline, the feature branch adds a clean three-file integration delta:
+### Verified implementation commit
+
+[`8c3a17aabae5d0d2b73fea91f4f88accfc5f4a01`](https://github.com/BrianVisas/TLCAmpcBrian/commit/8c3a17aabae5d0d2b73fea91f4f88accfc5f4a01) — `created a pipeline for creating and analysing drones in an mp4`
+
+GitHub attributes this implementation commit to `BrianVisas`. Compared with this fork's `main` baseline, it adds the clean three-file integration delta:
 
 - `cv_pipeline.py` — simulator/BoF integration service and TPT API
 - `tpt_video.py` — live TPT overlay and MP4 generation
