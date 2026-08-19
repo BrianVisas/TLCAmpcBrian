@@ -6,7 +6,11 @@ This repository is a fork of [`linda78/TLCAmpc`](https://github.com/linda78/TLCA
 
 This branch, `brian/thesis-tpt-integration`, isolates the trajectory-prediction integration developed for Brian Visas' Master's thesis work.
 
-Compared with this fork's `main` baseline, the original feature branch adds three files:
+The integration is directly traceable to the Brian-authored commit:
+
+[`8c3a17aabae5d0d2b73fea91f4f88accfc5f4a01`](https://github.com/BrianVisas/TLCAmpcBrian/commit/8c3a17aabae5d0d2b73fea91f4f88accfc5f4a01) — `created a pipeline for creating and analysing drones in an mp4`
+
+Compared with this fork's `main` baseline, that feature commit adds three files:
 
 - `cv_pipeline.py` — 661 lines
 - `tpt_video.py` — 405 lines
